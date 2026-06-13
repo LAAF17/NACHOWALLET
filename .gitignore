@@ -1,0 +1,7 @@
+node_modules/
+.env
+wallet.db
+wallet.db-wal
+wallet.db-shm
+*.log
+.DS_Store
